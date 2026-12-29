@@ -1,4 +1,4 @@
-# Lokio Button Group Card
+# Lokio Button Group Card v1.0.1
 
 **Версия: 1.0.1** · Custom Lovelace card для Home Assistant · Установка через HACS
 

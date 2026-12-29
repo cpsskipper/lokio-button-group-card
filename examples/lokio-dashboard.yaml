@@ -74,18 +74,23 @@ lokio-dashboard:
   lokio-button-group-background: transparent  # Фон группы
   lokio-button-group-gap: 8px  # Интервал кнопок
   lokio-button-group-button-height: 65px  # Высота кнопки
-  lokio-button-group-button-radius: 12px  # Скругление
+  lokio-button-group-button-radius: 10px  # Скругление
   lokio-button-group-button-background: var(--lokio-button-card-background-color)  # Фон кнопки
-  lokio-button-group-active-background: '#ffd166'  # Активный фон
+  lokio-button-group-active-background: var(--lokio-button-group-button-background)  # Активный фон
   lokio-button-group-text-color: var(--primary-text-color)  # Цвет текста
-  lokio-button-group-active-text-color: '#463516'  # Активный текст
+  lokio-button-group-active-text-color: var(--lokio-button-group-text-color)  # Активный текст
   lokio-button-group-icon-color: var(--lokio-button-card-icon-color)  # Цвет иконки
-  lokio-button-group-active-icon-color: '#463516'  # Активная иконка
+  lokio-button-group-active-icon-color: '#ffd166'  # Активная иконка
   lokio-button-group-icon-size: 24px  # Размер иконки
   lokio-button-group-font-size: 13px  # Размер текста
   lokio-button-group-font-weight: 500  # Насыщенность текста
-  lokio-button-group-padding: 4px  # Внутренний отступ
+  lokio-button-group-padding: 6px  # Внутренний отступ
   lokio-button-group-content-gap: 4px  # Интервал иконки и текста
-  lokio-button-group-border: none  # Рамка кнопки
-  lokio-button-group-active-border: none  # Активная рамка
+  lokio-button-group-border: 1px solid rgba(255,255,255,0.35)  # Рамка кнопки
+  lokio-button-group-active-border: var(--lokio-button-group-border)  # Активная рамка
   lokio-button-group-shadow: var(--ha-card-box-shadow)  # Тень кнопки
+  lokio-button-group-indicator-display: block  # Видимость
+  lokio-button-group-indicator-color: '#ffd166'  # Цвет индикатора
+  lokio-button-group-indicator-width: 22px  # Ширина индикатора
+  lokio-button-group-indicator-height: 2px  # Толщина индикатора
+  lokio-button-group-indicator-radius: 2px  # Скругление индикатора

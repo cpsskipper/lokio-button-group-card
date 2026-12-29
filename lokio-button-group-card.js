@@ -1,3 +1,4 @@
+// Lokio Button Group Card v1.0.1
 class LokioButtonGroupCard extends HTMLElement {
   constructor() {
     super();
@@ -22,11 +23,13 @@ class LokioButtonGroupCard extends HTMLElement {
       :host {display:block; min-width:0;}
       .group {display:grid; grid-template-columns:repeat(${columns},minmax(0,1fr)); gap:var(--lokio-button-group-gap,8px); background:var(--lokio-button-group-background,transparent);}
       button {font:inherit; font-size:var(--lokio-button-group-font-size,13px); font-weight:var(--lokio-button-group-font-weight,500); color:var(--lokio-button-group-text-color,var(--primary-text-color)); background:var(--lokio-button-group-button-background,var(--ha-card-background)); border:var(--lokio-button-group-border,none); border-radius:var(--lokio-button-group-button-radius,12px); min-width:0; height:var(--lokio-button-group-button-height,65px); padding:var(--lokio-button-group-padding,4px); box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:var(--lokio-button-group-content-gap,4px); cursor:pointer; touch-action:manipulation; box-shadow:var(--lokio-button-group-shadow,none);}
-      ha-icon {--mdc-icon-size:var(--lokio-button-group-icon-size,24px); color:var(--lokio-button-group-icon-color,var(--secondary-text-color));}
-      button[aria-pressed=true] {background:var(--lokio-button-group-active-background,#ffd166); color:var(--lokio-button-group-active-text-color,#463516); border:var(--lokio-button-group-active-border,none);}
-      button[aria-pressed=true] ha-icon {color:var(--lokio-button-group-active-icon-color,#463516);}
+      ha-icon {flex:none;--mdc-icon-size:var(--lokio-button-group-icon-size,24px); color:var(--lokio-button-group-icon-color,var(--secondary-text-color));}
+      button[aria-pressed=true] {background:var(--lokio-button-group-active-background,var(--lokio-button-group-button-background,var(--ha-card-background))); color:var(--lokio-button-group-active-text-color,var(--lokio-button-group-text-color,var(--primary-text-color))); border:var(--lokio-button-group-active-border,var(--lokio-button-group-border,none));}
+      button[aria-pressed=true] ha-icon {color:var(--lokio-button-group-active-icon-color,#ffd166);}
+      button::after {content:""; display:var(--lokio-button-group-indicator-display,block); width:var(--lokio-button-group-indicator-width,22px); max-width:100%; height:var(--lokio-button-group-indicator-height,2px); flex:none; border-radius:var(--lokio-button-group-indicator-radius,2px); background:transparent;}
+      button[aria-pressed=true]::after {background:var(--lokio-button-group-indicator-color,#ffd166);}
       button:focus-visible {outline:2px solid currentColor; outline-offset:-3px;}
-      span {max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+      span {flex:none; line-height:1.15; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
       .error {color:var(--error-color,#b00020); font-size:12px;}
       .error:empty {display:none;}
     </style><div class="group" role="group"></div><div class="error" role="alert"></div>`;
