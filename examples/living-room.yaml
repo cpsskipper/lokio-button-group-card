@@ -1,0 +1,45 @@
+type: custom:lokio-button-group-card
+group_id: living_room
+columns: 5
+remember_selection: true
+buttons:
+- id: bright
+  name: Яркий
+  icon: mdi:brightness-7
+  tap_action:
+    action: perform-action
+    perform_action: scene.turn_on
+    target:
+      entity_id: scene.living_room_bright
+- id: cozy
+  name: Уют
+  icon: mdi:lamp
+  tap_action:
+    action: perform-action
+    perform_action: scene.turn_on
+    target:
+      entity_id: scene.living_room_cozy
+- id: cinema
+  name: Кино
+  icon: mdi:movie-open
+  tap_action:
+    action: perform-action
+    perform_action: script.turn_on
+    target:
+      entity_id: script.living_room_cinema
+- id: evening
+  name: Вечер
+  icon: mdi:weather-night
+  tap_action:
+    action: perform-action
+    perform_action: scene.turn_on
+    target:
+      entity_id: scene.living_room_evening
+- id: 'off'
+  name: Выкл.
+  icon: mdi:power
+  tap_action:
+    action: perform-action
+    perform_action: script.turn_on
+    target:
+      entity_id: script.living_room_off
